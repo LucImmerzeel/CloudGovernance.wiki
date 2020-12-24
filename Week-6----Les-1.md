@@ -31,7 +31,7 @@ Een van de vijf pricipes () is het ervoor zorgen dat de
 ## ​Conformen de grote public cloud providers zich aan COBIT?
 
 ## ​Bronnen
-https://en.wikipedia.org/wiki/COBIT
-https://www.invensislearning.com/blog/what-is-cobit-framework/
-https://www.isaca.org/resources/cobit
-http://miroslawdabrowski.com/downloads/COBIT5/COBIT%205%20-%20Cheatsheet%20%5Bv1.0,%20Minimarisk%5D.pdf
+* https://en.wikipedia.org/wiki/COBIT
+* https://www.invensislearning.com/blog/what-is-cobit-framework/
+* https://www.isaca.org/resources/cobit
+* http://miroslawdabrowski.com/downloads/COBIT5/COBIT%205%20-%20Cheatsheet%20%5Bv1.0,%20Minimarisk%5D.pdf
