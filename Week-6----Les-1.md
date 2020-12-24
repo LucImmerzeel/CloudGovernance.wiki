@@ -20,7 +20,7 @@ Omdat governance en management verschillende objectieven, verantwoordelijkheden 
 Voor governance gebruikt COBIT de EDM methode: Evaluate, Direct, Monitor.
 Voor management gebruikt COBIT de PBRM methode: Plan, Build, Run, Monitor.
 
-​## Hoe bijdraagt COBIT aan de governance van cloud processen, componenten, services, business en de mensen die ermee werken.
+​## Hoe bijdraagt COBIT aan de governance van de hele organisatie.
 COBIT is een framework die ervoor zorgt dat de bedrijfsdoelen gekoppeld worden met de IT-operaties. Het wordt gedaan door verschillende prestatie-indicatoren. Deze helpen het integreren van de verantwoordelijkheden van de IT en bedrijfseenheden in een organisatie en de vooruitgang te controleren2.
 
 ## ​Worden alle aspecten die met Governance te maken hebben afgedekt?
