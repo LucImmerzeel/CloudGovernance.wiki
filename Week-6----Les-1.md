@@ -1,5 +1,6 @@
 # COBIT
 COBIT (Control Objectives for Information and Related Technologies) is een framework gemaakt door de ISACA (internationale vereniging gefocust op IT-governance) voor IT-management en IT-governance.
+https://www.youtube.com/watch?v=Ei3-1KgjARA  
 
 ## ​Wat is COBIT voor framework?
 COBIT definieert verschillende generieke processen voor het beheer van IT. Deze processen zijn cruciaal voor het creëren van een IT omgeving met een focus op effectieve IT-management en IT-governance. 
